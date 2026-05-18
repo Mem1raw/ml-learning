@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ea706a9-2a95-40a7-ace5-e069314cc202" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ML.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="1ea706a9-2a95-40a7-ace5-e069314cc202" name="Changes" comment="Create initial file for joblib">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Mem1raw"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Mem1raw/ml-learning.git",
+    "accountId": "bd38c584-a293-4bd8-84c3-88e3fc5af4e4"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -44,6 +52,7 @@
     "Python.SmallDataModel.executor": "Run",
     "Python.calorie_estimator.executor": "Run",
     "Python.joblib_usage.executor": "Run",
+    "Python.titanic_dataset.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -53,6 +62,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\pandas_usage" />
       <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\joblib_usage" />
     </key>
   </component>
@@ -71,6 +81,19 @@
       <option name="presentableId" value="Default" />
       <updated>1778870868567</updated>
     </task>
+    <task id="LOCAL-00001" summary="Create initial file for joblib">
+      <option name="closed" value="true" />
+      <created>1779013965752</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779013965752</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Create initial file for joblib" />
+    <option name="LAST_COMMIT_MESSAGE" value="Create initial file for joblib" />
   </component>
 </project>
