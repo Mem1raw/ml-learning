@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ea706a9-2a95-40a7-ace5-e069314cc202" name="Changes" comment="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage">
+    <list default="true" id="1ea706a9-2a95-40a7-ace5-e069314cc202" name="Changes" comment="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage&#10;&#10;learn decision tree">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -55,6 +55,8 @@
     "Python.heart_disase.executor": "Run",
     "Python.joblib_usage.executor": "Run",
     "Python.main.executor": "Run",
+    "Python.price_estimate.executor": "Run",
+    "Python.telco_customer_churn.executor": "Run",
     "Python.titanic_dataset.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
@@ -65,11 +67,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\trees\random_forest_examples" />
       <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\trees\decision_tree_examples" />
       <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\trees" />
       <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\rojdanin_is" />
       <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\pandas_usage" />
-      <recent name="C:\Users\emirh\Desktop\Emirhan\Projects\ML\joblib_usage" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -103,12 +105,21 @@
       <option name="project" value="LOCAL" />
       <updated>1779098599916</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage&#10;&#10;learn decision tree">
+      <option name="closed" value="true" />
+      <created>1779461629084</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1779461629084</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Create initial file for joblib" />
     <MESSAGE value="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage" />
-    <option name="LAST_COMMIT_MESSAGE" value="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage" />
+    <MESSAGE value="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage&#10;&#10;learn decision tree" />
+    <option name="LAST_COMMIT_MESSAGE" value="Create initial file for joblib&#10;&#10;Create and learn initial file for pandas library usage&#10;&#10;learn decision tree" />
   </component>
 </project>
